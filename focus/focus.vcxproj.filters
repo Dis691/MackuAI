@@ -1,0 +1,201 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="features\menu\menu.cpp">
+      <Filter>features\menu</Filter>
+    </ClCompile>
+    <ClCompile Include="WinMain.cpp" />
+    <ClCompile Include="features\settings\settings.cpp">
+      <Filter>features\settings</Filter>
+    </ClCompile>
+    <ClCompile Include="features\utils\utils.cpp">
+      <Filter>features\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="features\control\control.cpp">
+      <Filter>features\control</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui\imgui.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui\imgui_demo.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui\imgui_draw.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui\imgui_freetype.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui\imgui_stdlib.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui\imgui_tables.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui\imgui_widgets.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="features\dxgi\dxgi.cpp">
+      <Filter>features\dxgi</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui\imgui_impl_dx11.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui\imgui_impl_win32.cpp">
+      <Filter>imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="features\crypto\base64.cpp">
+      <Filter>features\crypto</Filter>
+    </ClCompile>
+    <ClCompile Include="features\crypto\crypto.cpp">
+      <Filter>features\crypto</Filter>
+    </ClCompile>
+    <ClCompile Include="features\dxgi\weaponmasks.cpp">
+      <Filter>features\dxgi</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui\plugins\implot.cpp">
+      <Filter>imgui\plugins</Filter>
+    </ClCompile>
+    <ClCompile Include="imgui\plugins\implot_items.cpp">
+      <Filter>imgui\plugins</Filter>
+    </ClCompile>
+    <ClCompile Include="driver\keyboard.cpp">
+      <Filter>driver</Filter>
+    </ClCompile>
+    <ClCompile Include="driver\mouse.cpp">
+      <Filter>driver</Filter>
+    </ClCompile>
+    <ClCompile Include="YOLOv11-ONNXRuntime-CPP\engine.cpp">
+      <Filter>YOLOv11-ONNXRuntime-CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="features\network\network.cpp">
+      <Filter>features\network</Filter>
+    </ClCompile>
+    <ClCompile Include="features\overlay\overlay.cpp">
+      <Filter>features\overlay</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="features">
+      <UniqueIdentifier>{48f645ae-d404-4a6f-a253-cc5642bc2a81}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="features\menu">
+      <UniqueIdentifier>{35b9bcfb-66f4-4a31-afca-62b24ec69552}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="features\settings">
+      <UniqueIdentifier>{977d35e1-e6a7-43d8-9478-d35fa5330b8c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="features\utils">
+      <UniqueIdentifier>{c2ea8243-21f7-49e1-b20c-8bff5a50fdb7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="features\control">
+      <UniqueIdentifier>{75612caf-1544-4c9a-9502-ed372376ea48}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="imgui">
+      <UniqueIdentifier>{9a1bc72e-e314-4996-8652-6f54ad2297bf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="imgui\plugins">
+      <UniqueIdentifier>{c0c8f340-1727-427b-a389-ff1648e29615}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="features\dxgi">
+      <UniqueIdentifier>{c3247a5c-446d-4113-b355-88fd040a944d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="features\crypto">
+      <UniqueIdentifier>{70b25cbf-e585-44ac-9cf8-eae5b82c1848}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="driver">
+      <UniqueIdentifier>{ac4e747f-e5ff-4d53-8323-027ae64f57e5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="YOLOv11-ONNXRuntime-CPP">
+      <UniqueIdentifier>{e103a3d8-22d2-4c1e-8fd4-83a1089db62e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="features\network">
+      <UniqueIdentifier>{8a1626d7-90fe-4b79-8c6a-344af0cf43f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="features\overlay">
+      <UniqueIdentifier>{d25c1825-fb9b-4f76-91e5-321bd3e8244c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="features\menu\menu.hpp">
+      <Filter>features\menu</Filter>
+    </ClInclude>
+    <ClInclude Include="features\settings\settings.hpp">
+      <Filter>features\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="includes.hpp" />
+    <ClInclude Include="features\utils\utils.hpp">
+      <Filter>features\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="features\control\control.hpp">
+      <Filter>features\control</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui\imconfig.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui\imgui.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui\imgui_freetype.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui\imgui_internal.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui\imgui_stdlib.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui\imstb_rectpack.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui\imstb_textedit.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui\imstb_truetype.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="features\dxgi\dxgi.hpp">
+      <Filter>features\dxgi</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui\imgui_impl_dx11.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui\imgui_impl_win32.h">
+      <Filter>imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="features\crypto\base64.h">
+      <Filter>features\crypto</Filter>
+    </ClInclude>
+    <ClInclude Include="features\crypto\crypto.hpp">
+      <Filter>features\crypto</Filter>
+    </ClInclude>
+    <ClInclude Include="features\dxgi\weaponmasks.hpp">
+      <Filter>features\dxgi</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui\plugins\implot.h">
+      <Filter>imgui\plugins</Filter>
+    </ClInclude>
+    <ClInclude Include="imgui\plugins\implot_internal.h">
+      <Filter>imgui\plugins</Filter>
+    </ClInclude>
+    <ClInclude Include="driver\keyboard.hpp">
+      <Filter>driver</Filter>
+    </ClInclude>
+    <ClInclude Include="driver\mouse.hpp">
+      <Filter>driver</Filter>
+    </ClInclude>
+    <ClInclude Include="YOLOv11-ONNXRuntime-CPP\engine.hpp">
+      <Filter>YOLOv11-ONNXRuntime-CPP</Filter>
+    </ClInclude>
+    <ClInclude Include="features\settings\hotkeys.hpp">
+      <Filter>features\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="features\network\network.hpp">
+      <Filter>features\network</Filter>
+    </ClInclude>
+    <ClInclude Include="features\overlay\overlay.hpp">
+      <Filter>features\overlay</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
